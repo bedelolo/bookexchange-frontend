@@ -13,6 +13,7 @@ import Profile from './pages/Profile';
 import Dashboard from './pages/Dashboard';
 import AdminDashboard from './pages/AdminDashboard';
 import Chat from './pages/Chat';
+import FAQ from './pages/FAQ';
 
 const App: React.FC = () => {
   return (
@@ -29,6 +30,7 @@ const App: React.FC = () => {
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/chat" element={<Chat />} />
           <Route path="/favorites" element={<Favorites />} />
+          <Route path="/faq" element={<FAQ />} />
           <Route path="/add-book" element={<CreateBook />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

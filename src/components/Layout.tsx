@@ -1,6 +1,7 @@
 import React from 'react';
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
+import LiveChatWidget from './LiveChatWidget';
 
 interface LayoutProps {
     children: React.ReactNode;
@@ -31,6 +32,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                         <ul className="space-y-4 text-sm text-primary-200">
                             <li><Link to="/books" className="hover:text-terracotta-400 transition-colors">Catalogue</Link></li>
                             <li><Link to="/categories" className="hover:text-terracotta-400 transition-colors">Collections</Link></li>
+                            <li><Link to="/faq" className="hover:text-terracotta-400 transition-colors">Centre d'aide (FAQ)</Link></li>
                             <li><Link to="/about" className="hover:text-terracotta-400 transition-colors">À propos</Link></li>
                         </ul>
                     </div>
@@ -66,6 +68,9 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                     </div>
                 </div>
             </footer>
+            
+            {/* Floating Live Chat */}
+            <LiveChatWidget />
         </div>
     );
 };
